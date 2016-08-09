@@ -4,22 +4,18 @@ First install Go
 
 https://golang.org/doc/install
 
-## Install Glide
-Then install glide for dependency management
-
-https://github.com/Masterminds/glide
-
-- <code>go get github.com/Masterminds/glide</code>
-- <code>cd ~/go/src/github.com/Masterminds/glide</code>
-- <code>go install</code>
 
 # Building speedtest
-- Clone speedtest <code>go get github.com/zpeters/speedtest</code>
-- <code>cd ~/go/src/github.com/zpeters/speedtest</code>
-- Get our dependencies <code>glide install</code>
-- <code>go build</code>
-- <code>go install</code>
+- Clone/build speedtest <code>go get github.com/zpeters/speedtest</code>
+- <code>cd ~/go/bin/code>
+- <code>./speedtest</code>
 
 # Cross Compiling
 - <code>cd ~/go/src/github.com/zpeters/speedtest</code>
 - <code>GOOS="linux" GOARC="arm" go build -o speedtest-linux-arm</code> (see http://dave.cheney.net/2015/08/22/cross-compilation-with-go-1-5)
+
+# Install Glide (optional)
+For just building speedtest the "go get" command below is all you need.  Glide will allow you to override the "latest" packages and build against the "supported" package versions in glide.yaml and glide.lock.  See https://github.com/Masterminds/glide
+
+- <code>go get github.com/Masterminds/glide</code>
+- See glide documentation for creating and using the "vendor" folder
