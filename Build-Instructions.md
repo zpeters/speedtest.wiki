@@ -4,11 +4,21 @@ First install Go
 
 https://golang.org/doc/install
 
+## Install Glide
+Then install glide for dependency management
+
+https://github.com/Masterminds/glide
+
+- <code>go get github.com/Masterminds/glide</code>
+- <code>cd ~/go/src/github.com/Masterminds/glide</code>
+- <code>go install</code>
+
 # Building speedtest
 - Clone speedtest <code>go get github.com/zpeters/speedtest</code>
-- Install speedtest (also installs dependencies) 
--- <code>cd ~/go/src/github.com/zpeters/speedtest</code>
--- <code>go install</code>
+- <code>cd ~/go/src/github.com/zpeters/speedtest</code>
+- Get our dependencies <code>glide install</code>
+- <code>go build</code>
+- <code>go install</code>
 
 # Cross Compiling
 - <code>cd ~/go/src/github.com/zpeters/speedtest</code>
